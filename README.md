@@ -1,0 +1,1 @@
+# Scriptovi_language_actualno
